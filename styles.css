@@ -21,3 +21,8 @@
 .hero-photo:hover{transform:scale(1.008)}
 @media(max-width:650px){.feature-meta{line-height:1.7}.feature h2{font-size:clamp(32px,9vw,43px)}.feature .button{max-width:100%;text-align:center;line-height:1.5}.hero-photo{box-shadow:0 14px 32px #14203318}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+
+
+/* Personal monogram logo */
+.brand-logo{display:block;width:42px;height:42px;flex:0 0 42px}
+@media(max-width:650px){.brand-logo{width:39px;height:39px;flex-basis:39px}}
